@@ -1,0 +1,10 @@
+a=2
+b=4.7
+c=True
+l=[1,2,3,44,7]
+t=[2,4,5,6]
+print(a)
+print(b)
+print(c)
+print(l)
+print(t)
